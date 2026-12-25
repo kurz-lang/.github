@@ -19,7 +19,7 @@ for i, item in items: print("{i + 1}. {item}")
 
 | Repository | Contents |
 |---|---|
-| [packages](https://github.com/kurz-lang/packages) | The list of libraries that `kurz install` knows, and how to add yours |
+| [libraries](https://github.com/kurz-lang/libraries) | The list of libraries that `kurz install` knows, and how to add yours |
 | [kurz-statistics](https://github.com/kurz-lang/kurz-statistics) | Median, percentiles, correlation and trends; also a template for your own library |
 
 ### Editors and tools

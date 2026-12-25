@@ -13,6 +13,7 @@ for i, item in items: print("{i + 1}. {item}")
 |---|---|
 | [kurz](https://github.com/kurz-lang/kurz) | The compiler, the standard library, the tests and the documentation |
 | [vscode-kurz](https://github.com/kurz-lang/vscode-kurz) | The VS Code extension |
+| [kurz.nvim](https://github.com/kurz-lang/kurz.nvim) | The Neovim plugin |
 | [examples](https://github.com/kurz-lang/examples) | Programs to read and try, from a guessing game to an online store |
 | [benchmarks](https://github.com/kurz-lang/benchmarks) | Tokens, speed and memory next to other languages, also where Kurz is behind |
 | [raycast-kurz](https://github.com/kurz-lang/raycast-kurz) | A search of the documentation from Raycast |

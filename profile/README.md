@@ -7,11 +7,14 @@ items := ["tea", "cake", "jam"]
 for i, item in items: print("{i + 1}. {item}")
 ```
 
-- **[Documentation](https://kurz-lang.github.io/kurz/)**: the whole language, with examples you can run
-- **[kurz](https://github.com/kurz-lang/kurz)**: the compiler, the standard library, the examples, the tests and the VS Code extension
-- **[Kurz Language for VS Code](https://marketplace.visualstudio.com/items?itemName=Mewton1.kurz-lang)**: the easiest way to start
-- **[Downloads](https://github.com/kurz-lang/kurz/releases)**: for Windows, Linux and Mac
-- **[Benchmarks](https://github.com/kurz-lang/kurz/blob/main/benchmark/README.md)**: length, speed and memory, also where Kurz is behind
-- **[Problems and ideas](https://github.com/kurz-lang/kurz/issues)**
+**[Documentation](https://kurz-lang.github.io/kurz/)** · **[Downloads](https://github.com/kurz-lang/kurz/releases)** · **[VS Code extension](https://marketplace.visualstudio.com/items?itemName=Mewton1.kurz-lang)**
 
-Kurz is at an early stage, so names and rules can still change.
+| Repository | Contents |
+|---|---|
+| [kurz](https://github.com/kurz-lang/kurz) | The compiler, the standard library, the tests and the documentation |
+| [vscode-kurz](https://github.com/kurz-lang/vscode-kurz) | The VS Code extension |
+| [examples](https://github.com/kurz-lang/examples) | Programs to read and try, from a guessing game to an online store |
+| [benchmarks](https://github.com/kurz-lang/benchmarks) | Tokens, speed and memory next to other languages, also where Kurz is behind |
+| [raycast-kurz](https://github.com/kurz-lang/raycast-kurz) | A search of the documentation from Raycast |
+
+Problems and ideas are welcome as [issues](https://github.com/kurz-lang/kurz/issues). Kurz is at an early stage, so names and rules can still change.

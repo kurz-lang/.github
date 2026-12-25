@@ -5,7 +5,7 @@ Thank you for wanting to help. Each part of Kurz has a repository of its own:
 | What it is about | Where |
 |---|---|
 | The language, its messages, speed, the standard library, the documentation | [kurz](https://github.com/kurz-lang/kurz) |
-| A new library | A repository of your own, then one line in [packages](https://github.com/kurz-lang/packages) |
+| A new library | A repository of your own, then one line in [libraries](https://github.com/kurz-lang/libraries) |
 | VS Code | [vscode-kurz](https://github.com/kurz-lang/vscode-kurz) |
 | Neovim | [kurz.nvim](https://github.com/kurz-lang/kurz.nvim) |
 | An example program | [examples](https://github.com/kurz-lang/examples) |

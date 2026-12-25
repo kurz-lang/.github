@@ -1,0 +1,9 @@
+name: Idea
+description: Something that Kurz could do better
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do, and how do you do it now?
+    validations:
+      required: true

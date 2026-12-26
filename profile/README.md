@@ -7,7 +7,7 @@ items := ["tea", "cake", "jam"]
 for i, item in items: print("{i + 1}. {item}")
 ```
 
-**[Documentation](https://kurz-lang.github.io/kurz/)** · **[Downloads](https://github.com/kurz-lang/kurz/releases)** · **[VS Code extension](https://marketplace.visualstudio.com/items?itemName=Mewton1.kurz-lang)**
+**[Documentation](https://kurz-lang.github.io/kurz/)** · **[Build a small game](https://kurz-lang.github.io/kurz/game.html)** · **[Downloads](https://github.com/kurz-lang/kurz/releases)** · **[VS Code extension](https://marketplace.visualstudio.com/items?itemName=Mewton1.kurz-lang)**
 
 ### The language
 
@@ -21,6 +21,9 @@ for i, item in items: print("{i + 1}. {item}")
 |---|---|
 | [libraries](https://github.com/kurz-lang/libraries) | The list of libraries that `kurz install` knows, and how to add yours |
 | [kurz-statistics](https://github.com/kurz-lang/kurz-statistics) | Median, percentiles, correlation and trends; also a template for your own library |
+| [kurz-window](https://github.com/kurz-lang/kurz-window) | A window for games, drawings and emulators |
+| [kurz-sound](https://github.com/kurz-lang/kurz-sound) | Sound files, tones and samples |
+| [kurz-images](https://github.com/kurz-lang/kurz-images) | Open, change, draw and save pictures |
 
 ### Editors and tools
 
